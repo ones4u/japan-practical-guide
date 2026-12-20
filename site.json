@@ -1,0 +1,31 @@
+{
+  "name": "Japan Practical Guide",
+  "initials": "JP",
+  "title": "Japan Practical Guide — rail passes, IC cards, Visit Japan Web and tax-free refunds",
+  "tagline": "Plain-English field guides for visitors to Japan, checked against official sources.",
+  "description": "Original English guides for visitors to Japan: the 2026/27 Japan Rail Pass price and break-even, smartEX Shinkansen booking and oversized baggage rules, Suica/PASMO/Welcome Suica and TOURIST PASMO, Visit Japan Web and the November 2026 tax-free refund method — with official sources and a checked date.",
+  "author": "Japan Practical Guide",
+  "email": "frise4u@gmail.com",
+  "domain": "ones4u.github.io/japan-practical-guide",
+  "base_path": "/japan-practical-guide",
+  "ga4_id": "",
+  "logo_text": "Japan Practical Guide",
+  "eyebrow": "Tokyo · Rail · IC cards · Tax-free",
+  "headline": "Japan by rail and IC card, minus the guesswork.",
+  "subheadline": "The October 2026 Japan Rail Pass prices, Shinkansen break-even sums and smartEX baggage rules; Suica, PASMO and TOURIST PASMO; Visit Japan Web and the refund-method tax-free system that began on 1 November 2026 — checked 21 December 2026.",
+  "footer_note": "Japan Practical Guide is an independent, non-commercial test edition. It is not legal, immigration or tax advice. Fares, fees and rules change — confirm on the official page linked in each guide before you travel.",
+  "disclosure_short": "This site carries no advertising or affiliate links. It is funded by no one; see the affiliate disclosure.",
+  "colors": {
+    "accent": "#9e2b25",
+    "accent_2": "#1f4e79",
+    "paper": "#fffdfb",
+    "surface": "#f7f1ee",
+    "ink": "#221b19",
+    "muted": "#6b5e59",
+    "line": "#e7dad4"
+  },
+  "nav_pages": [
+    {"slug": "about", "label": "About"},
+    {"slug": "contact", "label": "Contact"}
+  ]
+}

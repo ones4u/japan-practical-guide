@@ -18,8 +18,8 @@ Kansai International Airport (KIX) sits on an artificial island south of Osaka, 
 | **Osaka / Umeda** | JR HARUKA to Osaka Sta **¥1,900** (about 45–50 min) | JR Kansai Airport Rapid **about ¥1,210** (65 min) | Osaka Station **¥1,800** (about 60 min) |
 | **Shin-Osaka** | JR HARUKA **¥1,900** (about 50 min) | JR Kansai Airport Rapid to Osaka + local (slower) | Kintetsu Uehommachi / Shinsaibashi ¥1,800 |
 | **Kyoto** | JR HARUKA **¥2,700** (about 75 min) | JR Kansai Airport Rapid to Osaka + JR Kyoto Line, about ¥1,880 and 2 h | Kyoto Station **¥2,800** (about 85–90 min) |
-| **Kobe** | HARUKA to Kobe **¥2,300**; or JR Rapid + Kobe Line about ¥1,710 | JR Kansai Airport Rapid via Osaka (about 1 h 47 min) | Kobe Sannomiya **¥2,400** (about 1 h 5 min) |
-| **Nara** | HARUKA **¥2,200** (via Tennoji/Osaka to Nara) | JR Rapid to Tennoji/Osaka and change | Nara **¥2,400** |
+| **Kobe** | HARUKA one-way ticket to Kobe **¥2,300** (change at Osaka/Shin-Osaka); or JR Rapid + Kobe Line about ¥1,710 | JR Kansai Airport Rapid via Osaka (about 1 h 47 min) | Kobe Sannomiya **¥2,400** (about 1 h 5 min) |
+| **Nara** | HARUKA one-way ticket to Nara **¥2,200** (change at Tennoji/Osaka) | JR Rapid to Tennoji/Osaka and change | Nara **¥2,400** |
 | **Universal Studios Japan** | JR Yumesaki Line from Nishikujo | JR Kansai Airport Rapid to Nishikujo, change | USJ **¥1,800** |
 
 All HARUKA prices in the table are the discounted one-way tickets for foreign passport holders entering as a Temporary Visitor; child fares are half. KATE bus fares are adult one way.
@@ -30,7 +30,7 @@ Kansai Airport Station is shared by two separate companies. **JR West** runs the
 
 ## 2. JR HARUKA: rose on 1 November 2026
 
-The HARUKA (Kansai-Airport Express) runs direct from Kansai Airport to Tennoji, Osaka, Shin-Osaka and Kyoto, with some services continuing to Kobe and Nara. The discounted **HARUKA One-way Ticket** — the price printed below, for foreign passport holders on a Temporary Visitor entry — changed for tickets **sold on or after 1 November 2026**:
+The HARUKA (Kansai-Airport Express) runs direct from Kansai Airport to Tennoji, Osaka, Shin-Osaka and Kyoto. The discounted **HARUKA One-way Ticket** — the price printed below, for foreign passport holders on a Temporary Visitor entry — is also sold to Kobe and Nara (where you change to a JR line; for Kobe change at Osaka or Shin-Osaka) and changed for tickets **sold on or after 1 November 2026**:
 
 | From Kansai Airport to | Adult | Child (6–11) | Sold through 31 Oct 2026 |
 | --- | --- | --- | --- |

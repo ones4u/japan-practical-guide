@@ -39,7 +39,7 @@ Since **25 March 2026**, KDDI's povo2.0 has sold a visitor-only, data-only eSIM 
 | Unlimited Data (5 days) + 0.5 GB (60 days) | ¥2,510 | Same |
 | Unlimited Data (7 days) + 0.5 GB (60 days) | ¥3,390 | Same |
 
-On the same date povo **discontinued** the 1 GB (3 days), 10 GB (15 days), unlimited 2 hours, 6 hours, 24 hours and 3-day plans that existed before, so older guides still quote plans that are no longer sold. The unlimited plans use a promo code: you choose when the unlimited period starts. Povo notes that the topping line-up differs from the "Japan SIM" sold at Lawson stores, and that speeds may be restricted during congestion.
+On the same date povo **discontinued** the old 1 GB (3 days), 10 GB (15 days) and unlimited 2-hour, 6-hour, 24-hour and 3-day top-ups (the 3-day unlimited option returns only as the new bundled plan with 0.5 GB), so older guides still quote plans that are no longer sold. The unlimited plans use a promo code: you choose when the unlimited period starts. Povo notes that the topping line-up differs from the "Japan SIM" sold at Lawson stores, and that speeds may be restricted during congestion.
 
 ## 2. Prepaid SIM cards sold in Japan: SoftBank and the resellers
 

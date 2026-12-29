@@ -15,6 +15,8 @@ japan, 2027, tokyo, kyoto, osaka, shinkansen, 2026, accommodation tax, fares, re
 
 ## Key guides
 
+- [Where to Stay in Japan 2026/27: Hotels, Ryokan, Onsen and Capsule Hotels](https://ones4u.github.io/japan-practical-guide/blog/japan-hotels-ryokan-onsen-accommodation-tax-tattoo-minpaku-2026-27/): Japan's accommodation tax by city for 2026/27 (Tokyo 3% from April 2027, Kyoto up to ¥10,000, Osaka, Sapporo, Okinawa), bathing tax, tattoo rules and minpaku limits.
+- [Shopping in Japan 2026/27: Don Quijote, Drugstores, 100-Yen Shops and Outlets](https://ones4u.github.io/japan-practical-guide/blog/japan-shopping-2026-27-don-quijote-drugstores-100-yen-shops-outlets-ems-surface-shipping/): The new tax-free refund method from 1 November 2026, Don Quijote, drugstores, outlets and Japan Post shipping.
 - [Eating Out in Japan 2026/27](https://ones4u.github.io/japan-practical-guide/blog/japan-dining-food-allergies-tipping-payment-2026-27-tax-8-10-1-percent-otoshi-reservations-smoking/): How paying for a meal in Japan works in 2026/27, from the National Tax Agency, the Consumer Affairs Agency, the Japan Tourism Agency and JNTO.
 - [Our New 2027 Companion Ebook: Korea, Japan & Thailand Practical Travel Guide](https://ones4u.github.io/japan-practical-guide/blog/japan-practical-guide-2027-ebook-announcement-korea-japan-thailand-travel-guide/): An announcement from the Japan Practical Guide team: we have published our own 2027 companion book.
 - [Japan Regional Rail Passes 2026/27](https://ones4u.github.io/japan-practical-guide/blog/japan-regional-rail-passes-2026-27-jr-east-pass-tokyo-wide-jr-west-kansai-wide-hiroshima-kyushu-hokkaido-shikoku-hokuriku-arch/): What every major Japanese regional rail pass costs in December 2026, read from JR East, JR West, JR Kyushu, JR Hokkaido.
@@ -42,7 +44,7 @@ japan, 2027, tokyo, kyoto, osaka, shinkansen, 2026, accommodation tax, fares, re
 - Sitemap: https://ones4u.github.io/japan-practical-guide/sitemap.xml
 - Contact: contact@ones4u.github.io
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-28.
+- Guides are published daily; the newest guide is dated 2026-12-29.
 
 ## Citation
 

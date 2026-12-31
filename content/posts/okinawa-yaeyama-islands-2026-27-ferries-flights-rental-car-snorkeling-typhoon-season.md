@@ -153,8 +153,6 @@ What that means in practice:
 
 **When is typhoon season in Okinawa?** The JMA normal is 2.2 typhoon approaches in August, 1.9 in September and 1.5 in July out of 7.7 a year. August–September is the peak; build a spare day on the main island before an international flight.
 
-**Do I need a rental car?** On Okinawa main island the Yui Rail and buses serve Naha; north of Naha you need a car or the limited limousine bus. On Ishigaki, Miyakojima and Iriomote, public transport is thin — book a car and bring a 1949 Geneva Convention international driving permit.
-
 ## Official sources
 
 - Okinawa Urban Monorail — fares and free passes (1-day ¥1,000, 2-day ¥1,800): https://yui-rail.co.jp/ticketinfo-ticket/ticketinfo/1day-pass/

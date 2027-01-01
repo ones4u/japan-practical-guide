@@ -15,6 +15,7 @@ japan, 2027, tokyo, kyoto, osaka, shinkansen, 2026, accommodation tax, fares, re
 
 ## Key guides
 
+- [Hokkaido Travel Guide 2026/27: Sapporo, Otaru, Hakodate, Furano, Biei and Asahiyama](https://ones4u.github.io/japan-practical-guide/blog/hokkaido-travel-guide-2026-27-sapporo-otaru-hakodate-furano-biei-asahiyama-accommodation-tax-rail-pass-winter-driving/): Hokkaido Rail Pass ¥22,000–¥37,000 and area passes ¥10,000/¥11,000, Sapporo–Hakodate ¥9,770, the Shinkansen to Sapporo not before FY2038, the accommodation tax from 1 April 2026 (Sapporo ¥300–¥1,000 a night), Sapporo subway and tram fares, 2027 snow festival dates, Asahiyama Zoo penguin walks, and winter road closures and driving rules.
 - [Japan Cherry Blossom, Autumn Foliage, Rainy Season and Typhoons 2027: JMA Normals and 2026 Records](https://ones4u.github.io/japan-practical-guide/blog/japan-cherry-blossom-autumn-foliage-2027-tsuyu-typhoon-jma-normals-2026-records-sapporo-tokyo-kyoto-osaka-fukuoka-okinawa/): JMA 2026 sakura dates against the normals (Tokyo 19 vs 24 March; Kyoto 23 vs 26 March; Sapporo 18 April vs 1 May), the first 2027 forecasts (Tokyo 19 March, Kyoto and Osaka 24 March, Sapporo 20 April; Naha 17 January), autumn foliage in 2026, the 2026 rainy season and the 32-storm typhoon year with 3 landfalls.
 - [Okinawa and the Yaeyama Islands 2026/27: Ferries, Flights, Rental Cars, Swimming and Typhoon Season](https://ones4u.github.io/japan-practical-guide/blog/okinawa-yaeyama-islands-2026-27-ferries-flights-rental-car-snorkeling-typhoon-season/): Zamami, Tokashiki, Taketomi, Iriomote and Miyakojima: 2026/27 ferry fares (Queen Zamami ¥3,950, Taketomi ¥970), no ferries to Miyako, Okinawa Expressway ETC tolls, Kabira Bay's no-swim rule, Churaumi at ¥2,180 and typhoon data.
 - [Japan Festivals, Fireworks and Snow Festivals 2027: Sapporo, Gion, Tenjin, Sumida, Nebuta and Hakata](https://ones4u.github.io/japan-practical-guide/blog/japan-festivals-fireworks-2027-sapporo-snow-festival-gion-matsuri-tenjin-matsuri-sumida-nebata-hakata-yamakasa/): Sapporo Snow Festival 2027 (4–11 Feb, confirmed), Gion and Tenjin processions, Sumida fireworks, Nebuta and Hakata Yamakasa: dates, paid seats and what is not yet announced.
@@ -48,7 +49,7 @@ japan, 2027, tokyo, kyoto, osaka, shinkansen, 2026, accommodation tax, fares, re
 - Sitemap: https://ones4u.github.io/japan-practical-guide/sitemap.xml
 - Contact: contact@ones4u.github.io
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-31.
+- Guides are published daily; the newest guide is dated 2027-01-01.
 
 ## Citation
 

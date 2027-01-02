@@ -15,6 +15,7 @@ japan, 2027, tokyo, kyoto, osaka, shinkansen, 2026, accommodation tax, fares, re
 
 ## Key guides
 
+- [Japanese Alps Travel Guide 2026/27: Kanazawa, Takayama, Shirakawa-go, Matsumoto and Kamikochi](https://ones4u.github.io/japan-practical-guide/blog/japanese-alps-travel-guide-2026-27-kanazawa-takayama-shirakawa-go-matsumoto-kamikochi/): Hokuriku Shinkansen Tokyo–Kanazawa ¥14,600 in 2 h 24 min, the ¥35,000 Hokuriku Arch Pass and ¥19,800 Takayama-Hokuriku pass, Nohi bus fares from 1 December 2026 (Takayama–Shirakawa-go ¥2,900, Shirakawa-go–Kanazawa ¥2,900), the 11/17/24/31 January 2027 Shirakawa-go light-up (pass only, gate 15:30), Matsumoto Castle ¥1,200 timed ticket, Kamikochi closed to 16 April 2027 with access 05:00–19:00 from 2027, and Kanazawa/Takayama/Matsumoto accommodation taxes.
 - [Kyushu Travel Guide 2026/27: Fukuoka, Yufuin, Beppu, Nagasaki, Kumamoto and Kagoshima](https://ones4u.github.io/japan-practical-guide/blog/kyushu-travel-guide-2026-27-fukuoka-yufuin-beppu-nagasaki-kumamoto-kagoshima-jr-kyushu-rail-pass-sunq-bus-taxes-airport-access/): the JR Kyushu Rail Pass at ¥12,000–26,000 (¥1,000 cheaper online), Yufuin no Mori timetables and ¥6,130 fare, the SUNQ bus pass at ¥8,000–17,000, Fukuoka, Kumamoto and Kagoshima airport buses and trams, Fukuoka City's ¥200/¥500 accommodation tax, Beppu's ¥250/¥500 bathing tax, Beppu's seven hells (¥2,400), Kumamoto Castle (¥800) and the ¥250 Sakurajima ferry.
 - [Hokkaido Travel Guide 2026/27: Sapporo, Otaru, Hakodate, Furano, Biei and Asahiyama](https://ones4u.github.io/japan-practical-guide/blog/hokkaido-travel-guide-2026-27-sapporo-otaru-hakodate-furano-biei-asahiyama-accommodation-tax-rail-pass-winter-driving/): Hokkaido Rail Pass ¥22,000–¥37,000 and area passes ¥10,000/¥11,000, Sapporo–Hakodate ¥9,770, the Shinkansen to Sapporo not before FY2038, the accommodation tax from 1 April 2026 (Sapporo ¥300–¥1,000 a night), Sapporo subway and tram fares, 2027 snow festival dates, Asahiyama Zoo penguin walks, and winter road closures and driving rules.
 - [Japan Cherry Blossom, Autumn Foliage, Rainy Season and Typhoons 2027: JMA Normals and 2026 Records](https://ones4u.github.io/japan-practical-guide/blog/japan-cherry-blossom-autumn-foliage-2027-tsuyu-typhoon-jma-normals-2026-records-sapporo-tokyo-kyoto-osaka-fukuoka-okinawa/): JMA 2026 sakura dates against the normals (Tokyo 19 vs 24 March; Kyoto 23 vs 26 March; Sapporo 18 April vs 1 May), the first 2027 forecasts (Tokyo 19 March, Kyoto and Osaka 24 March, Sapporo 20 April; Naha 17 January), autumn foliage in 2026, the 2026 rainy season and the 32-storm typhoon year with 3 landfalls.
@@ -50,7 +51,7 @@ japan, 2027, tokyo, kyoto, osaka, shinkansen, 2026, accommodation tax, fares, re
 - Sitemap: https://ones4u.github.io/japan-practical-guide/sitemap.xml
 - Contact: contact@ones4u.github.io
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2027-01-01.
+- Guides are published daily; the newest guide is dated 2027-01-02.
 
 ## Citation
 
